@@ -1,0 +1,18 @@
+.sectionContainer {
+  padding: 60px 20px;
+  background-color: #d8e0e2;
+  text-align: center;
+}
+
+.titulo {
+  font-size: 20px;
+  color: #262b3e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.titulo :hover{
+  text-decoration: underline;
+}
+
+
+

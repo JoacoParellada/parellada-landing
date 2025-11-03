@@ -1,0 +1,41 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  font-family: var(--font-poppins);
+  background-color: #123d5f;
+  color: white;
+}
+
+.logo {
+  height: auto;
+  width: 450px;
+  cursor: pointer;
+  margin: 1.8rem;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  padding: 1rem;
+  margin-right: 1.8rem;
+}
+
+.menu a {
+  color: white;
+  text-decoration:double;
+  transition: opacity 0.3s;
+}
+
+.menu a:hover {
+  opacity: 0.7;
+
+}
