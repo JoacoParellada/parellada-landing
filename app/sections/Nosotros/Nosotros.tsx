@@ -1,6 +1,5 @@
 "use client";
 import styles from "./Nosotros.module.css";
-import Image from "next/image";
 
 export default function Nosotros() {
   return (

@@ -1,6 +1,6 @@
-'use client';
+"use client";
 import Image from "next/image";
-import styles from "./Servicios.module.css"
+import styles from "./Servicios.module.css";
 
 export default function Servicios() {
   return (
@@ -13,11 +13,11 @@ export default function Servicios() {
         <div className={styles.card}>
           <div className={styles.imagen}>
             <Image
-            src="/iconos/laborales.png"
-            alt="Imagen Servicio Derecho Laboral"
-            width={80}
-            height={70}
-            priority
+              src="/iconos/laborales.png"
+              alt="Imagen Servicio Derecho Laboral"
+              width={80}
+              height={70}
+              priority
             />
           </div>
           <h3 className={styles.subtitulo}>Derecho Laboral</h3>
@@ -33,11 +33,11 @@ export default function Servicios() {
         <div className={styles.card}>
           <div className={styles.imagen}>
             <Image
-            src="/iconos/comerciales.png"
-            alt="Imagen Servicio Derecho Comercial"
-            width={80}
-            height={70}
-            priority
+              src="/iconos/comerciales.png"
+              alt="Imagen Servicio Derecho Comercial"
+              width={80}
+              height={70}
+              priority
             />
           </div>
           <h3 className={styles.subtitulo}>Derecho Comercial</h3>
@@ -53,11 +53,11 @@ export default function Servicios() {
         <div className={styles.card}>
           <div className={styles.imagen}>
             <Image
-            src="/iconos/civiles.png"
-            alt="Imagen Servicios Derecho Civil"
-            width={80}
-            height={70}
-            priority
+              src="/iconos/civiles.png"
+              alt="Imagen Servicios Derecho Civil"
+              width={80}
+              height={70}
+              priority
             />
           </div>
           <h3 className={styles.subtitulo}>Derecho Civil</h3>
@@ -73,11 +73,11 @@ export default function Servicios() {
         <div className={styles.card}>
           <div className={styles.imagen}>
             <Image
-            src="/iconos/reales.png"
-            alt="Imagen Servicios Derechos Reales"
-            width={80}
-            height={70}
-            priority
+              src="/iconos/reales.png"
+              alt="Imagen Servicios Derechos Reales"
+              width={80}
+              height={70}
+              priority
             />
           </div>
           <h3 className={styles.subtitulo}>Derecho Reales</h3>

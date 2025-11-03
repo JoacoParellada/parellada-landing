@@ -1,5 +1,5 @@
 import styles from './Contacto.module.css';
-import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaRegClock, FaBalanceScale } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaBalanceScale } from 'react-icons/fa';
 
 export default function Contacto() {
   return (

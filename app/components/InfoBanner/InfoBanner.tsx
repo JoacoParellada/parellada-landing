@@ -1,5 +1,5 @@
-import styles from './InfoBanner.module.css';
-import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaRegClock } from 'react-icons/fa';
+import styles from "./InfoBanner.module.css";
+import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope } from "react-icons/fa";
 
 export default function InfoBanner() {
   return (
