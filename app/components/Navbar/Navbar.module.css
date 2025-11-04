@@ -1,3 +1,4 @@
+/* ...existing code... */
 .navbar {
   position: fixed;
   top: 0;
@@ -14,28 +15,103 @@
   color: white;
 }
 
+/* Logo */
 .logo {
   height: auto;
-  width: 450px;
+  width: 400px; /* reducido para mejor responsividad */
   cursor: pointer;
-  margin: 1.8rem;
+  margin: 0.8rem;
 }
 
+/* Desktop menu */
 .menu {
   display: flex;
   gap: 24px;
   list-style: none;
   padding: 1rem;
   margin-right: 1.8rem;
+  align-items: center;
 }
 
 .menu a {
   color: white;
-  text-decoration:double;
+  text-decoration: none;
   transition: opacity 0.3s;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 .menu a:hover {
-  opacity: 0.7;
+  opacity: 0.8;
+}
 
+/* Hamburger button (hidden en desktop) */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  gap: 6px;
+  padding: 8px;
+  margin-right: 1rem;
+  cursor: pointer;
+}
+
+.line {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* MOBILE: ocultar menu y mostrar hamburguesa */
+@media (max-width: 768px) {
+  .logo {
+    width: 220px;
+    margin-left: 12px;
+  }
+
+  .hamburger {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .menu {
+    display: none; /* por defecto oculto */
+  }
+
+  /* cuando el menu está abierto */
+  .open {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    background: #123d5f;
+    flex-direction: column;
+    padding: 12px;
+    gap: 12px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    min-width: 180px;
+  }
+
+  .open a {
+    display: block;
+    padding: 8px 12px;
+    color: white;
+  }
+}
+
+/* Ajuste para pantallas muy pequeñas */
+@media (max-width: 420px) {
+  .logo {
+    width: 200px;
+  }
+
+  .open {
+    right: 8px;
+    min-width: 150px;
+  }
 }

@@ -1,5 +1,10 @@
-import styles from './Contacto.module.css';
-import { FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaBalanceScale } from 'react-icons/fa';
+import styles from "./Contacto.module.css";
+import {
+  FaMapMarkerAlt,
+  FaPhoneAlt,
+  FaEnvelope,
+  FaBalanceScale,
+} from "react-icons/fa";
 
 export default function Contacto() {
   return (
@@ -39,7 +44,8 @@ export default function Contacto() {
         <div className={styles.columnaDerecha}>
           <iframe
             title="Ubicación Estudio Jurídico Parellada"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3350.1242214888102!2d-68.85224652368335!3d-32.89488377361461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x967e090f84008c3d%3A0xc02d77e9572d7390!2sEstudio%20jur%C3%ADdico%20%22Parellada%20y%20Asociados%22!5e0!3m2!1ses!2sar!4v1751308996229!5m2!1ses!2sar"            width="100%"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3350.1242214888102!2d-68.85224652368335!3d-32.89488377361461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x967e090f84008c3d%3A0xc02d77e9572d7390!2sEstudio%20jur%C3%ADdico%20%22Parellada%20y%20Asociados%22!5e0!3m2!1ses!2sar!4v1751308996229!5m2!1ses!2sar"
+            width="100%"
             height="100%"
             loading="lazy"
             allowFullScreen
